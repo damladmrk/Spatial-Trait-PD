@@ -1,0 +1,45 @@
+============================================================
+TRAIT-AUGMENTED SPATIAL PD — ANALYSIS REPORT
+Grid: 40x40  |  Generations: 50  |  Seed: 42
+============================================================
+
+--- TRACK 1: UNIFORM POPULATION SWEEP ---
+
+  Best trait config per mode (b=1.6):
+    sync   → 'High α'  (coop=0.934)
+    async  → 'High α'  (coop=0.959)
+    fixed  → 'High α'  (coop=0.936)
+
+  Sync vs async difference (b=1.6):
+    Uniform                   sync=0.314  async=0.297  diff=+0.018  (sync better)
+    Low γ                     sync=0.386  async=0.346  diff=+0.040  (sync better)
+    High β                    sync=0.091  async=0.063  diff=+0.028  (sync better)
+    High α                    sync=0.934  async=0.959  diff=-0.025  (async better)
+    High α+β, Low γ           sync=0.395  async=0.374  diff=+0.021  (sync better)
+
+  Final cooperation by b (sync, Uniform config):
+    b=1.0  ████                  0.231
+    b=1.2  █████                 0.253
+    b=1.4  █████                 0.278
+    b=1.6  ██████                0.314
+    b=1.8  ██████                0.348
+    b=2.0  ███████               0.355
+
+--- TRACK 2: ZONED GRID (sync, b=1.6) ---
+
+  Final cooperation per zone:
+    TL High α (learners)      ██████████████████    0.940
+    TR High β (social)        ███                   0.163
+    BL High γ (selfish)       ███                   0.172
+    BR Balanced               ██████                0.325
+
+  Zone ranking (most cooperative → least):
+    TL High α (learners)       0.940
+    BR Balanced                0.325
+    BL High γ (selfish)        0.172
+    TR High β (social)         0.163
+
+  Overall final cooperation:
+    0.400
+
+============================================================
